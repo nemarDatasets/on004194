@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Visual ECoG dataset",
-  "description": "Intracranial EEG (ECoG) recordings from 14 epilepsy patients implanted with clinical surface and depth electrodes, with two patients also carrying high-density research grids. Participants viewed grayscale pattern stimuli and color images of several categories. Stimuli varied in spatial and temporal properties, including pRF mapping bars, spatial and temporal patterns, and six-category localizers. Pre-implantation T1 MRI, FreeSurfer surface reconstructions and derivative broadband and preprocessed data are included.",
-  "methods_description": "Patients fixated a central cross or point and monitored it for a color change while viewing visual stimuli during clinical monitoring. Recordings used standard clinical grid and depth electrodes, plus high-density research grids in two patients. Derivatives include common-average-referenced data, broadband power envelopes, and epoched trials.",
+  "description": "This dataset contains intracranial EEG (ECoG) recordings from 14 epilepsy patients implanted with clinical surface and depth electrodes, with two patients also having a high-density research grid. Participants viewed grayscale pattern stimuli and colored category images (faces, bodies, buildings, objects, scenes, scrambled) that varied in spatial and temporal properties, while performing a stimulus-orthogonal fixation task. The dataset includes pre-implantation T1 MRI, FreeSurfer reconstructions with retinotopic atlases, and derivatives such as common-average-referenced and broadband data.",
+  "methods_description": "Patients were implanted with standard clinical grid and depth electrodes. Two also received a high-density research grid. They fixated a central cross or point and monitored it for a color change while viewing stimuli for population receptive field mapping, spatial pattern, temporal pattern, and category localizer tasks. Pre-implantation T1 MRI was used to localize electrodes. Derivatives include common-average-referenced voltage data and time-varying broadband power envelope responses.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -86,16 +86,13 @@
   },
   "keywords": [
     {
-      "term": "Electrocorticography"
-    },
-    {
-      "term": "ECoG"
+      "term": "electrocorticography"
     },
     {
       "term": "iEEG"
     },
     {
-      "term": "Visual Cortex"
+      "term": "visual cortex"
     },
     {
       "term": "population receptive field"
@@ -104,7 +101,9 @@
       "term": "temporal dynamics"
     },
     {
-      "term": "Epilepsy"
+      "term": "Epilepsy",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004827"
     }
   ],
   "related_identifiers": [
@@ -230,8 +229,7 @@
     ".white",
     ".white_avg",
     ".xfm",
-    ".yaml",
-    ".yml"
+    ".yaml"
   ],
-  "source_hash": "7e0d8127677aa69712493017b52814b63417706de5d14f85bc2da7b4df94b5ec"
+  "source_hash": "232df71e6d51035112f3067d6b32413357e32c86d35dfc6026f26fbb946034d5"
 }
